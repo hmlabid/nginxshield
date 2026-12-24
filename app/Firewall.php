@@ -513,6 +513,19 @@ foreach ($reasons as $ip => $reason) {
 /*
  * 5. GENERATE NGINX DENY LIST
  */
+
+/* Final whitelist enforcement before generating deny rules. */
+foreach ($whitelist as $ip => $_) {
+    unset(
+        $blocked[$ip],
+        $counts[$ip],
+        $rate[$ip],
+        $reasons[$ip],
+        $alerts[$ip],
+        $loginFailures[$ip]
+    );
+}
+
 ksort($blocked);
 
 $content = "# Automatically managed by NginxShield\n";
