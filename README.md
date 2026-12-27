@@ -150,5 +150,6 @@ sudo nginx -t
 sudo systemctl reload nginx
 ```
 
+Please note that the GitHub repository may not reflect the latest version currently deployed on the HMLab website.
 
 Read full explanation on https://www.hmlab.id/blog/nginxshield-firewall-anti-ddos
